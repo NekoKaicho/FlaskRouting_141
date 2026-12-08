@@ -13,11 +13,15 @@ def success(name):
 @app.route('/login', methods=['POST', 'GET'])
 def login():
     if request.method == 'POST':
-        user = request.form['nm']
+        user = request.form.get('nm', '').strip()
+        if not user:
+            return render_template('login.html', error='Nama tidak boleh kosong!')
         return redirect(url_for('success', name=user))
-    else:
-        user = request.args.get('nm')
+
+    user = request.args.get('nm', '').strip()
+    if user:
         return redirect(url_for('success', name=user))
+    return render_template('login.html')
 
 if __name__ == '__main__':
     app.run(debug=True)
