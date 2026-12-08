@@ -10,7 +10,7 @@
 <body>
     <div class="container">
         <h2>Login Berhasil</h2>
-        <p class="success-text">Selamat datang, <strong>{{ name }}</strong>! Kamu berhasil login lewat Flask routing.</p>
+        <p class="success-text">Selamat datang, <strong>{{ name }}</strong>.</p>
         <div class="actions">
             <button type="button" class="btn-secondary" data-name="{{ name }}" onclick="sapaUser(this.dataset.name)">Tes Static JS</button>
             <a class="btn-back" href="{{ url_for('index') }}">Kembali ke Login</a>
