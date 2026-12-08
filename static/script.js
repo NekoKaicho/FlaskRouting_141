@@ -1,3 +1,3 @@
 function sapaUser(nama) {
-    alert("Halo " + nama + "! File static JavaScript berhasil terhubung.");
+    alert("Halo " + nama + "! Welcome to New World.");
 }

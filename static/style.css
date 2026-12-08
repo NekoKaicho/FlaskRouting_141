@@ -17,7 +17,6 @@ body {
     overflow: hidden;
 }
 
-/* Bentuk lembut di belakang panel biar efek liquid glass kelihatan */
 body::before,
 body::after {
     content: '';
