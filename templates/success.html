@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Berhasil - Flask</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</head>
+<body>
+    <div class="container">
+        <h2>Login Berhasil</h2>
+        <p class="success-text">Selamat datang, <strong>{{ name }}</strong>! Kamu berhasil login lewat Flask routing.</p>
+        <div class="actions">
+            <button type="button" class="btn-secondary" data-name="{{ name }}" onclick="sapaUser(this.dataset.name)">Tes Static JS</button>
+            <a class="btn-back" href="{{ url_for('index') }}">Kembali ke Login</a>
+        </div>
+    </div>
+</body>
+</html>
